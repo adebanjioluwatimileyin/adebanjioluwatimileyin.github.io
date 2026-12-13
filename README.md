@@ -12,8 +12,9 @@ scientific/engineering ML systems.
 ```
 adebanjioluwatimileyin.github.io/
 ├── index.html              Landing page
-├── projects.html           Project portfolio
-├── research.html           Research interests
+├── projects.html           Research and projects, by theme
+├── research.html           Forwards older links to projects.html
+├── about.html              Background, approach, teaching and awards
 ├── physicsnemo.html        Five ongoing PhysicsNeMo studies and interim results
 ├── research-outputs.html   Papers, reports, and thesis writeups
 ├── experience.html         Professional experience
@@ -21,6 +22,7 @@ adebanjioluwatimileyin.github.io/
 ├── skills.html             Technical skills
 ├── cv.html                 CV downloads
 ├── contact.html            Contact page
+├── roadmaps.html           Learning roadmaps (edit content/roadmaps.json and content/roadmaps.html)
 ├── assets/
 │   ├── css/site.css        Site styling
 │   └── js/nav.js           Navigation behaviour
